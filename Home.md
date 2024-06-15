@@ -1,5 +1,3 @@
-# Home
-
 ## ToDoList Application in Next.js
 
 Bienvenido a la wiki de la aplicación ToDoList desarrollada con Next.js. Aquí encontrarás toda la documentación necesaria para comprender, utilizar y contribuir al proyecto.
